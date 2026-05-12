@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>支付结果</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body data-page="payment-result">
+  <main class="page">
+    <section class="card">
+      <div class="eyebrow">Step 3 / 3</div>
+      <h1>支付结果页面</h1>
+      <p>展示 Unified Checkout 返回的交易结果。完成查看后可以返回收银台重新发起支付。</p>
+
+      <section class="debug">
+        <h2>Readable Result</h2>
+        <div id="readableResult" class="result-panel">
+          <div class="result-title">No payment result yet.</div>
+          <div class="result-message">支付页尚未返回结果。</div>
+        </div>
+      </section>
+
+      <section class="debug">
+        <h2>Decoded Result JWT</h2>
+        <pre id="resultLog"></pre>
+      </section>
+
+      <section class="debug">
+        <h2>Checkout Log</h2>
+        <pre id="checkoutLog"></pre>
+      </section>
+
+      <p class="helper-text"><a href="/">返回收银台</a></p>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>United Checkout</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body data-page="unified-checkout">
+  <main class="page">
+    <section class="card">
+      <div class="eyebrow">Step 2 / 3</div>
+      <h1>United Checkout 页面</h1>
+      <p>这里仍然使用 Unified Checkout 标准挂载方式，但视觉上只占一个区域。默认先显示支付方式，选择后切换为支付表单；如果取消选择，再切回支付方式。</p>
+
+      <section class="checkout-stage">
+        <div class="checkout-panel checkout-panel-selection">
+          <div class="checkout-panel-header">
+            <h2>支付方式</h2>
+          </div>
+          <div id="payment-buttons"></div>
+        </div>
+        <div class="checkout-panel checkout-panel-screen">
+          <div class="checkout-panel-header">
+            <h2>支付页面</h2>
+          </div>
+          <div id="payment-screen"></div>
+        </div>
+      </section>
+
+      <section class="debug">
+        <h2>Checkout Log</h2>
+        <pre id="checkoutLog"></pre>
+      </section>
+
+      <p class="helper-text"><a href="/">返回收银台</a></p>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

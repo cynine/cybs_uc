@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cybersource Unified Checkout Demo</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body data-page="checkout-entry">
+  <main class="page">
+    <section class="card">
+      <div class="eyebrow">Step 1 / 3</div>
+      <h1>收银台页面</h1>
+      <p>首屏只负责创建 Capture Context。点击支付后，跳转到独立的 Unified Checkout 页面继续支付。</p>
+
+      <div class="banner">
+        <div><strong>说明：</strong>首屏保留现有日志打印，方便继续观察会话创建请求和响应。</div>
+        <div id="configSummary"></div>
+      </div>
+
+      <form id="launchForm">
+        <label>
+          Amount
+          <input id="amount" type="number" min="0.01" step="0.01" value="10.00">
+        </label>
+        <label>
+          Currency
+          <input id="currency" type="text" value="PHP">
+        </label>
+        <button id="submitButton" type="submit">支付</button>
+      </form>
+
+      <section class="info-grid">
+        <article class="info-card">
+          <h2>当前流程</h2>
+          <ol class="flow-list">
+            <li>收银台页面创建会话</li>
+            <li>跳转 United Checkout 页面完成支付</li>
+            <li>支付完成或取消后，进入结果页面</li>
+          </ol>
+        </article>
+        <article class="info-card">
+          <h2>跳转说明</h2>
+          <p>会话数据会暂存在当前浏览器会话中，支付页和结果页从同一份数据继续流程。</p>
+        </article>
+      </section>
+
+      <section class="debug">
+        <h2>Debug</h2>
+        <pre id="debugLog"></pre>
+      </section>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
